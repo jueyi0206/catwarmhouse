@@ -417,7 +417,7 @@ window.CAT_DATA = {
       "personality": "斯文外貌，聰明白身，身手矯捷",
       "health": "疫苗 ☑、節育 ☑",
       "story": "",
-      "photos": ["cats/baitou-1.jpg", "cats/baitou-2.jpg"],
+      "photos": ["cats/baitou-1.jpg", "cats/baitou-2.jpg", "cats/baitou-3.jpg"],
       "video": "",
       "confirmed": "2026-10-30"
     },
