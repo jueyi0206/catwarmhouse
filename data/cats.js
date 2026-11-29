@@ -737,7 +737,7 @@ window.CAT_DATA = {
       "personality": "可愛嘟嘟嘴，睡前會討摸、清盤徹底、喝水量多",
       "health": "疫苗 ☑、節育 ☑",
       "story": "",
-      "photos": ["cats/heizuanshi-1.jpg"],
+      "photos": ["cats/heizuanshi-1.jpg", "cats/heizuanshi-2.jpg", "cats/heizuanshi-3.jpg"],
       "video": "",
       "confirmed": "2026-10-30"
     },
