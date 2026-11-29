@@ -753,7 +753,7 @@ window.CAT_DATA = {
       "personality": "頭頂黑斑點，活動力極強、喜爬高、愛催飯",
       "health": "疫苗 ☑、節育 ☑",
       "story": "",
-      "photos": ["cats/brook-1.jpg"],
+      "photos": ["cats/brook-1.jpg", "cats/brook-2.jpg", "cats/brook-3.jpg"],
       "video": "",
       "confirmed": "2026-10-30"
     },
