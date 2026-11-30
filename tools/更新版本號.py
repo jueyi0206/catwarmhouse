@@ -11,7 +11,8 @@
 
 什麼時候要跑：
     改過 assets/ 或 data/ 裡的檔案之後，推上 GitHub 之前跑一次。
-    最後會順便產生每隻貓的網頁（cat/<id>.html）和 sitemap.xml，見 tools/產生貓咪頁.py。
+    最後會順便產生每隻貓的網頁（cat/<id>.html）和 sitemap.xml，見 tools/產生貓咪頁.py；
+    再把首頁、列表頁的貓咪卡片等內容預先寫進 HTML，見 tools/預先寫入內容.py。
 
 怎麼跑（在專案資料夾開終端機）：
     python tools/更新版本號.py
@@ -260,6 +261,16 @@ def main():
     import importlib.util
     spec = importlib.util.spec_from_file_location(
         "gen_cat_pages", os.path.join(ROOT, "tools", "產生貓咪頁.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.main()
+
+    # 首頁、列表頁由 JavaScript 填的內容（貓咪卡片、數字、消息、小知識），
+    # 也預先寫進 HTML，不跑程式的搜尋引擎、AI 也讀得到（2026-11-30，見 tools/預先寫入內容.py）。
+    # 要放在最後：用的是上面更新完版本號的網頁和資料。
+    print()
+    spec = importlib.util.spec_from_file_location(
+        "prerender", os.path.join(ROOT, "tools", "預先寫入內容.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     mod.main()
