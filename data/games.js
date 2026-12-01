@@ -16,6 +16,15 @@ window.GAMES_DATA = {
 
   "games": [
     {
+      "id": "cat-petting",
+      "name": "擼貓拆彈",
+      "desc": "按住摸貓，爽度進綠區就放手！太早主子嫌你敷衍，太晚小心被咬。共三關，主子都是貓窩裡的真實貓咪。",
+      "type": "light",
+      "url": "https://jueyi0206.github.io/cat-petting/",
+      "cover": "game-cat-petting.jpg",
+      "note": "※ 這只是遊戲，貓咪在遊戲裡的反應不代表牠們真實的性格。"
+    },
+    {
       "id": "cat-pinball",
       "name": "貓貓保衛戰",
       "desc": "用左右貓爪把毛線球彈上去，打跑來偷罐頭的壞蛋！共三關，手機和電腦都能直接點開玩。",
