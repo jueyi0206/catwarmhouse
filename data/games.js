@@ -18,7 +18,7 @@ window.GAMES_DATA = {
     {
       "id": "cat-petting",
       "name": "擼貓拆彈",
-      "desc": "按住摸貓，爽度進綠區就放手！太早主子嫌你敷衍，太晚小心被咬。共三關，主子都是貓窩裡的真實貓咪。",
+      "desc": "按住摸貓，進綠區就放手！有三種難度、能收集稱號。太早放主子嫌你敷衍，太晚放小心被咬，主子都是貓窩裡的真實貓咪。",
       "type": "light",
       "url": "https://jueyi0206.github.io/cat-petting/",
       "cover": "game-cat-petting.jpg",
