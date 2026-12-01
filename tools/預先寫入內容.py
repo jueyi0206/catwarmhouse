@@ -40,6 +40,7 @@ TARGETS = {
     "adopted.html": ["adopted-years", "adopted-list"],
     "news.html":    ["news-list"],
     "tips.html":    ["tip-featured", "tip-list"],
+    "games.html":   ["game-list"],
 }
 
 BROWSERS = [

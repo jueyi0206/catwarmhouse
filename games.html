@@ -18,7 +18,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <link rel="icon" href="images/favicon.png?v=e05dc69b" type="image/png">
-<link rel="stylesheet" href="assets/style.css?v=2359e8cc">
+<link rel="stylesheet" href="assets/style.css?v=baa3e538">
 </head>
 <body>
 
@@ -57,12 +57,12 @@
     <p class="lead">貓窩志工自製的網頁小遊戲，點開就能直接玩，不用下載安裝。<br>
        手機和電腦都可以輕鬆遊玩！</p>
 
-    <div id="game-list" class="cat-grid"></div>
+    <!-- 遊戲分「隨手玩」「大型冒險」兩區，由 data/games.js 的 type 決定（程式在 assets/site.js 的 initGames） -->
+    <!--預先寫入 game-list--><div id="game-list"><section class="game-sec"><h2>🎮 大型冒險｜要先下載</h2><p class="lead">有關卡和完整的遊戲畫面。第一次開啟要下載遊戲資源（約十幾二十秒），<b>建議在 Wi-Fi 環境下玩</b>。</p><div class="cat-grid game-grid"><a class="cat-card" href="https://jueyi0206.github.io/cat-pinball/" target="_blank" rel="noopener"><div class="cat-photo"><img src="images/game-cat-pinball.jpg?v=0a286e5f" alt="貓貓保衛戰"></div><div class="cat-body"><span class="tag tag-wait">檔案較大・建議 Wi-Fi</span><h3>貓貓保衛戰 ↗</h3><p class="cat-desc">用左右貓爪把毛線球彈上去，打跑來偷罐頭的壞蛋！共三關，手機和電腦都能直接點開玩。</p></div></a><a class="cat-card" href="https://jueyi0206.github.io/antarctic-cats/" target="_blank" rel="noopener"><div class="cat-photo"><img src="images/game-antarctic-cats.jpg?v=0a286e5f" alt="南極大冒險"></div><div class="cat-body"><span class="tag tag-wait">檔案較大・建議 Wi-Fi</span><h3>南極大冒險 ↗</h3><p class="cat-desc">帶著三隻貓衝過冰原，撿魚罐頭、插旗子、閃冰洞！共四關，手機和電腦都能直接點開玩。</p></div></a></div></section></div><!--/預先寫入-->
 
     <div class="card" style="margin-top:20px">
-      <h3>🎮 關於這些小遊戲</h3>
-      <p>這些遊戲是由貓窩的志工自己設計製作、放在獨立網頁空間上的小作品，點選上方卡片就會開啟新分頁直接遊玩。第一次開啟時需要下載遊戲資源（約十幾二十秒），<b>建議在 Wi-Fi 環境下開啟</b>。</p>
-      <p style="margin-bottom:0">玩不玩都不影響領養，純粹是做好玩的！如果你喜歡，非常歡迎分享給朋友一起玩，順便讓更多人知道這裡有一窩正在等待溫暖家庭的貓咪 🐾</p>
+      <h3>🐾 關於這些小遊戲</h3>
+      <p style="margin-bottom:0">這些遊戲是貓窩的志工自己設計製作的小作品，點選卡片就會開新分頁直接玩。玩不玩都不影響領養，純粹是做好玩的！如果你喜歡，非常歡迎分享給朋友一起玩，順便讓更多人知道這裡有一窩正在等待溫暖家庭的貓咪 🐾</p>
     </div>
 
     <h2>看看真實世界裡等家的貓咪</h2>
@@ -113,7 +113,7 @@
 </footer>
 
 <script src="data/cats.js?v=cff49a4c"></script>
-<script src="data/games.js?v=29ebe26f"></script>
-<script src="assets/site.js?v=ddb2d951"></script>
+<script src="data/games.js?v=c39dc00d"></script>
+<script src="assets/site.js?v=451ce6e3"></script>
 </body>
 </html>

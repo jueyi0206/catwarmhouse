@@ -1291,11 +1291,19 @@ function initGames() {
   var box = document.getElementById('game-list');
   if (!box || !window.GAMES_DATA) return;
 
-  var limit = parseInt(box.dataset.limit, 10);
   var list = (window.GAMES_DATA.games || []);
-  if (limit) list = list.slice(0, limit);
 
-  box.innerHTML = list.length ? list.map(function (g) {
+  // 2026-12-01 起分兩區：輕量的放上面（點開就能玩），Godot 這類大檔案的放下面。
+  // 遊戲的 type 寫 "big" 就進大型冒險，其他（包括沒寫）都算隨手玩。
+  // 某一區沒有遊戲時整區不顯示。
+  var 分區 = [
+    { type: 'light', title: '⚡ 隨手玩｜點開就能玩', tag: '秒開・免下載', tagCls: 'tag-ok',
+      lead: '檔案很小，手機也很順，等公車就能玩一局。' },
+    { type: 'big', title: '🎮 大型冒險｜要先下載', tag: '檔案較大・建議 Wi-Fi', tagCls: 'tag-wait',
+      lead: '有關卡和完整的遊戲畫面。第一次開啟要下載遊戲資源（約十幾二十秒），<b>建議在 Wi-Fi 環境下玩</b>。' }
+  ];
+
+  function card(g, sec) {
     var cover = g.cover
       ? '<img src="images/' + g.cover + PHOTO_V + '" alt="' + g.name + '">'
       : '<span aria-hidden="true">' + (g.icon || '🎮') + '</span>';
@@ -1303,13 +1311,29 @@ function initGames() {
       '<a class="cat-card" href="' + g.url + '" target="_blank" rel="noopener">' +
         '<div class="cat-photo">' + cover + '</div>' +
         '<div class="cat-body">' +
-          '<span class="tag tag-ok">網頁遊戲・免下載</span>' +
+          '<span class="tag ' + sec.tagCls + '">' + sec.tag + '</span>' +
           '<h3>' + g.name + ' ↗</h3>' +
           '<p class="cat-desc">' + (g.desc || '') + '</p>' +
           (g.note ? '<p class="draft-note" style="color:var(--ink-soft);font-weight:400">' + g.note + '</p>' : '') +
         '</div>' +
       '</a>';
-  }).join('') : '<p class="lead">目前沒有遊戲。</p>';
+  }
+
+  var html = 分區.map(function (sec) {
+    var games = list.filter(function (g) {
+      return (g.type === 'big' ? 'big' : 'light') === sec.type;
+    });
+    if (!games.length) return '';
+    return '<section class="game-sec">' +
+             '<h2>' + sec.title + '</h2>' +
+             '<p class="lead">' + sec.lead + '</p>' +
+             '<div class="cat-grid game-grid">' +
+               games.map(function (g) { return card(g, sec); }).join('') +
+             '</div>' +
+           '</section>';
+  }).join('');
+
+  box.innerHTML = html || '<p class="lead">目前沒有遊戲。</p>';
 }
 
 /* ---------- 啟動 ---------- */
