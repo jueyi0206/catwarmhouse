@@ -1312,6 +1312,7 @@ function initGames() {
         '<div class="cat-photo">' + cover + '</div>' +
         '<div class="cat-body">' +
           '<span class="tag ' + sec.tagCls + '">' + sec.tag + '</span>' +
+          (g.counter ? ' <span class="tag tag-ok tag-count" data-counter="' + g.counter + '" hidden></span>' : '') +
           '<h3>' + g.name + ' ↗</h3>' +
           '<p class="cat-desc">' + (g.desc || '') + '</p>' +
           (g.note ? '<p class="draft-note" style="color:var(--ink-soft);font-weight:400">' + g.note + '</p>' : '') +
@@ -1334,6 +1335,28 @@ function initGames() {
   }).join('');
 
   box.innerHTML = html || '<p class="lead">目前沒有遊戲。</p>';
+  initGameCounters();
+}
+
+/* 遊戲卡片上的「🐾 已被嚕 ○ 次」（2026-12-02，擼貓拆彈的全網總被嚕次數）
+   games.js 的遊戲寫了 counter（Google Apps Script 網址）才會有這顆標籤；先藏著，抓到數字才淡入。
+   讀不到就一直藏著，不影響卡片。預先寫入（無頭 Chrome）時不抓，免得把當下的數字寫死在 HTML 裡。 */
+function initGameCounters() {
+  if (navigator.webdriver || /HeadlessChrome/.test(navigator.userAgent) || !window.fetch) return;   // 預先寫入用的是無頭 Chrome
+  var els = document.querySelectorAll('.tag-count[data-counter]');
+  Array.prototype.forEach.call(els, function (el) {
+    var url = el.getAttribute('data-counter');
+    if (!/^https:\/\/script\.google\.com\//.test(url)) return;
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        var n = d ? Number(d.count) : NaN;
+        if (!(n >= 0)) return;
+        el.textContent = '🐾 已被嚕 ' + Math.floor(n).toLocaleString('en-US') + ' 次';
+        el.hidden = false;
+      })
+      .catch(function () {});
+  });
 }
 
 /* ---------- 啟動 ---------- */

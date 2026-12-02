@@ -22,6 +22,7 @@ window.GAMES_DATA = {
       "type": "light",
       "url": "https://jueyi0206.github.io/cat-petting/",
       "cover": "game-cat-petting.jpg",
+      "counter": "https://script.google.com/macros/s/AKfycbyzDxbJUanaNFuFRe_EjE_khZK5ifcc5U4jEZNfVmnYIOwdjYJeS1Sc8DzZwCF0UlDi/exec",
       "note": "※ 這只是遊戲，貓咪在遊戲裡的反應不代表牠們真實的性格。"
     },
     {
