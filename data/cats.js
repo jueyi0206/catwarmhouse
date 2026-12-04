@@ -761,6 +761,7 @@ window.CAT_DATA = {
       "id": "qiufeng",
       "name": "秋楓",
       "status": "wait",
+      "hide": true,            // 2026-12-04 去當店貓，下架（瑞億告知）
       "sex": "公",
       "age": "2個月",
       "color": "虎斑帶白",
@@ -781,6 +782,7 @@ window.CAT_DATA = {
       "id": "qiumei",
       "name": "秋妹",
       "status": "wait",
+      "hide": true,            // 2026-12-04 去當店貓，下架（瑞億告知）
       "sex": "母",
       "age": "2個月",
       "color": "虎斑帶白",

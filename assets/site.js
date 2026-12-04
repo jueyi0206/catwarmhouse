@@ -238,7 +238,7 @@ function initCatList() {
   var box = document.getElementById('cat-list');
   if (!box || !window.CAT_DATA) return;
 
-  var all = window.CAT_DATA.cats || [];
+  var all = catsShown();
   var limit = parseInt(box.dataset.limit, 10);
 
   // 手機版一次先放這麼多隻，其餘按「看更多」才出來。
@@ -373,6 +373,14 @@ function initPaw() {
    官網四個地方（列表、首頁縮圖條、數字統計、單貓頁）都要跳過。 */
 function adoptedShown() {
   return (window.CAT_DATA && window.CAT_DATA.adopted || []).filter(function (c) {
+    return !c.hide;
+  });
+}
+
+/* 等家的貓也一樣：hide: true 的不列出、不算進數字、單貓頁也不顯示
+   （2026-12-04 秋楓、秋妹去當店貓時補上；原本只有找到家的貓有這個開關）。 */
+function catsShown() {
+  return (window.CAT_DATA && window.CAT_DATA.cats || []).filter(function (c) {
     return !c.hide;
   });
 }
@@ -576,7 +584,7 @@ function dragToScroll(box) {
 /* ---------- 統計數字 ---------- */
 function initStats() {
   if (!window.CAT_DATA) return;
-  var cats = window.CAT_DATA.cats || [];
+  var cats = catsShown();
 
   var map = {
     'stat-wait':    cats.length,                               // 等家的貓咪一律都是等家中
@@ -700,7 +708,7 @@ function initCatDetail() {
   // 舊網址 cat.html?id=xxx 則從網址取得
   var params = new URLSearchParams(location.search);
   var id = document.body.dataset.catId || params.get('id');
-  var all = (window.CAT_DATA.cats || []).concat(adoptedShown());
+  var all = catsShown().concat(adoptedShown());
   var cat = all.filter(function (c) { return c.id === id; })[0];
 
   // 舊網址自動轉到新網址（stay=1 是 404 頁轉回來的，代表新網頁還沒產生，就留在這裡）
