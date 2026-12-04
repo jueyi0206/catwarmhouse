@@ -825,13 +825,13 @@ window.CAT_DATA = {
         "認養人一眼就看中了進寶。雖然已經有相當的養貓經驗，仍然多次從外地專程來跟她互動，仔細向志工了解她的需要，也很快安排好後續的事。謝謝這份用心。",
         "到新家的當晚，細心的爸爸一一帶著家裡的貓室友來跟進寶打招呼。進寶適應得很快，已經找到可以窩著的小地盤，也乖乖讓爸爸戴上項圈了。"
       ],
-      "photos": ["cats/jinbao-1.jpg", "cats/jinbao-2.jpg", "cats/jinbao-3.jpg"],
+      "photos": ["adopted/jinbao-1.jpg", "adopted/jinbao-2.jpg", "adopted/jinbao-3.jpg"],
       "video": "https://www.youtube.com/shorts/6IAKYtvc5WA",
       "sources": [
         { "label": "送養日（官方 FB）", "url": "https://www.facebook.com/permalink.php?story_fbid=1706965721442816&id=100063882136906" },
         { "label": "送養日（官方 IG）", "url": "https://www.instagram.com/p/DgZ4Z3JkoSn/" }
       ],
-      "confirmed": "2026-12-01 故事依官方送養文（FB／IG 同日發布）整理。送養日貼文沒寫確切日期，homeDate 照瑞億 11/27 說的先填 2026-11；照片目前用等家時的沙龍照"
+      "confirmed": "2026-12-01 故事依官方送養文（FB／IG 同日發布）整理。送養日貼文沒寫確切日期，homeDate 照瑞億 11/27 說的先填 2026-11；照片 2026-12-04 換成送養文的第 5、7、2 張（第 2 張認養人臉蓋笑臉），原圖在 日暖粉專_新入住送養/圖片_已送出/30_進寶_*.jpg"
     },
     {
       "id": "ponkan",
