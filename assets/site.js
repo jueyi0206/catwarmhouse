@@ -227,8 +227,20 @@ function catCard(cat) {
         (meta ? '<p class="cat-meta">' + meta + '</p>' : '') +
         '<p class="cat-desc">' + (cat.personality || '') + '</p>' +
         healthLine +
+        stayLine(cat) +
       '</div>' +
     '</a>';
+}
+
+/* ---------- 駐點：在別的地方等家的貓 ----------
+   2026-12-04 秋楓、秋妹到貓餐廳駐點等家時加的。資料寫法：
+     "stay": { "name": "店名", "url": "店家的 IG 或 FB" }
+   有 stay 的貓：卡片多一行駐點地點；單貓頁的詢問按鈕改成聯絡駐點店家
+   （領養由駐點店家負責，不是私訊貓窩）。沒寫 stay 的貓完全不受影響。 */
+function stayLine(cat) {
+  return (cat.stay && cat.stay.name)
+    ? '<p class="cat-stay">📍 目前在' + cat.stay.name + '駐點</p>'
+    : '';
 }
 
 /* ---------- 2. 貓咪列表 ---------- */
@@ -742,6 +754,7 @@ function initCatDetail() {
 
   var photo = photoCollage(cat);
   var 已送養 = cat.status === 'home';
+  var 駐點 = !!(cat.stay && cat.stay.name);   // 在別的地方駐點等家（見 stayLine）
 
   // 故事可以是一段字串，也可以是好幾段（已送養的貓多半是好幾段）
   var story = cat.story || '';
@@ -787,10 +800,23 @@ function initCatDetail() {
         storyHtml +
         videoBlock(cat) +
         (已送養 ? sourceLine(cat) : '') +
+        (!已送養 && 駐點
+          ? '<div class="card stay-card">' +
+              '<p style="margin:0">📍 ' + cat.name + '目前在<b>「' + cat.stay.name + '」</b>駐點等家。<br>' +
+              '想認識或領養' + cat.name + '，請直接聯絡' + cat.stay.name + '。</p>' +
+            '</div>'
+          : '') +
         (已送養
           ? '<p class="btn-row" style="margin-top:24px">' +
               '<a class="btn" href="cats.html">看看等家的貓咪</a>' +
               '<a class="btn-ghost" href="adopted.html">其他找到家的貓</a>' +
+            '</p>'
+          : 駐點
+          ? '<p class="btn-row" style="margin-top:24px">' +
+              (cat.stay.url
+                ? '<a class="btn" href="' + cat.stay.url + '" target="_blank" rel="noopener">聯絡' + cat.stay.name + ' ↗</a>'
+                : '') +
+              '<a class="btn-ghost" href="cats.html">看看其他等家的貓咪</a>' +
             '</p>'
           : '<p class="btn-row" style="margin-top:24px">' +
               '<a class="btn" href="adopt.html">先看領養流程</a>' +

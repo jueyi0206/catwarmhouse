@@ -761,7 +761,6 @@ window.CAT_DATA = {
       "id": "qiufeng",
       "name": "秋楓",
       "status": "wait",
-      "hide": true,            // 2026-12-04 去當店貓，下架（瑞億告知）
       "sex": "公",
       "age": "2個月",
       "color": "虎斑帶白",
@@ -776,13 +775,13 @@ window.CAT_DATA = {
         "cats/qiufeng-3.jpg"
       ],
       "video": "",
-      "confirmed": ""
+      "stay": { "name": "貓這邊餐飲俱樂部", "url": "https://www.instagram.com/cathere1985/" },
+      "confirmed": "2026-12-04 起到貓這邊餐飲俱樂部駐點等家（對方 IG 貼文 https://www.instagram.com/p/DgZRfZHxkzx/）；瑞億說領養找貓餐廳"
     },
     {
       "id": "qiumei",
       "name": "秋妹",
       "status": "wait",
-      "hide": true,            // 2026-12-04 去當店貓，下架（瑞億告知）
       "sex": "母",
       "age": "2個月",
       "color": "虎斑帶白",
@@ -797,7 +796,8 @@ window.CAT_DATA = {
         "cats/qiumei-3.jpg"
       ],
       "video": "",
-      "confirmed": ""
+      "stay": { "name": "貓這邊餐飲俱樂部", "url": "https://www.instagram.com/cathere1985/" },
+      "confirmed": "2026-12-04 起到貓這邊餐飲俱樂部駐點等家（對方 IG 貼文 https://www.instagram.com/p/DgZRfZHxkzx/）；瑞億說領養找貓餐廳"
     }
   ],
 

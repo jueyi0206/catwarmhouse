@@ -164,6 +164,10 @@ def cat_body(cat):
     if rows:
         parts.append('<div class="card">' + "".join(
             "<p><b>%s</b>｜%s</p>" % (t, esc(v)) for t, v in rows) + "</div>")
+    stay = cat.get("stay") or {}
+    if stay.get("name") and not home:
+        parts.append("<p>📍 目前在「%s」駐點等家，想認識或領養請直接聯絡%s。</p>"
+                     % (esc(stay["name"]), esc(stay["name"])))
     st = story_list(cat)
     if st:
         parts.append("<h3>牠的故事</h3>" + "".join("<p>%s</p>" % esc(s) for s in st))

@@ -184,8 +184,31 @@ def stamp_hero():
     print("頁首橫幅版本號：v=" + ver)
 
 
+def check_data_js():
+    """data/*.js 有語法錯誤時，網頁那一區會整個空白，但不會有任何錯誤提示，
+    所以每次先用 node 讀一遍（2026-12-04 news.js 內文多了一個真的換行，最新消息整個消失才加的）。
+    有錯就停下來，不要把壞掉的資料上傳。"""
+    import subprocess
+    bad = []
+    for name in sorted(os.listdir("data")):
+        if not name.endswith(".js"):
+            continue
+        r = subprocess.run(["node", "-e", "global.window={};require('./data/" + name + "')"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0:
+            lines = [l for l in r.stderr.splitlines() if l.strip()]
+            bad.append("data/" + name + "：" + " / ".join(lines[:3]))
+    if bad:
+        print("⚠️  資料檔有語法錯誤，網頁讀不到，先修好再跑：")
+        for b in bad:
+            print("    " + b)
+        print("    常見原因：字串裡有真的換行（要寫成 \\n）、少了逗號或引號")
+        sys.exit(1)
+
+
 def main():
     os.chdir(ROOT)
+    check_data_js()
     check_css_braces()
     stamp_hero()
     stamp_photos()

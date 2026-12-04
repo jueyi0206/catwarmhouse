@@ -7,7 +7,7 @@
    =========================================================== */
 @font-face {
   font-family: "Huninn";
-  src: url("fonts/huninn-subset.woff2?v=a115c56b") format("woff2");
+  src: url("fonts/huninn-subset.woff2?v=79552e14") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
@@ -299,6 +299,17 @@ h3 { font-size: 1.1rem; margin: 1.6em 0 .4em; }
   margin: 8px 0 0;
   padding-top: 8px;
   border-top: 1px dashed var(--line);
+}
+/* 在別的地方駐點等家的貓（data/cats.js 的 stay） */
+.cat-stay {
+  font-size: .84rem;
+  font-weight: 700;
+  color: var(--brand-dk);
+  margin: 8px 0 0;
+}
+.stay-card {
+  margin-top: 18px;
+  border-left: 4px solid var(--brand);
 }
 .chk-box {
   display: inline-flex;
