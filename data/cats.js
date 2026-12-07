@@ -38,22 +38,6 @@ window.CAT_DATA = {
 
   "cats": [
     {
-      "id": "cream",
-      "name": "奶油",
-      "status": "wait",
-      "sex": "公",
-      "age": "1歲+",
-      "color": "白色長毛",
-      "colorType": "白貓",
-      "feature": "亮顏小王子",
-      "personality": "個性溫潤親人，善討摸不喜抱，被摸會瞇眼、尾巴豎直",
-      "health": "疫苗 ☑、節育 ☑",
-      "story": "待貓窩提供",
-      "photos": ["cats/cream-1.jpg", "cats/cream-2.jpg", "cats/cream-3.jpg"],
-      "video": "https://www.youtube.com/shorts/Bq_afoAB8ng",
-      "confirmed": "2026-10-30"
-    },
-    {
       "id": "chienchien",
       "name": "錢錢",
       "status": "wait",
@@ -807,6 +791,23 @@ window.CAT_DATA = {
   // （從官方 FB／IG 整理來的，要附上原貼文連結）：
   //   "source": "https://www.facebook.com/…"
     "adopted": [
+    {
+      "id": "cream",
+      "name": "奶油",
+      "status": "home",
+      "homeDate": "2026-12",
+      "sex": "公",
+      "age": "1歲+",
+      "color": "白色長毛",
+      "colorType": "白貓",
+      "feature": "亮顏小王子",
+      "personality": "個性溫潤親人，善討摸不喜抱，被摸會瞇眼、尾巴豎直",
+      "health": "疫苗 ☑、節育 ☑",
+      "story": "",
+      "photos": ["cats/cream-1.jpg", "cats/cream-2.jpg", "cats/cream-3.jpg"],
+      "video": "https://www.youtube.com/shorts/Bq_afoAB8ng",
+      "confirmed": "⚠️ 2026-12-07 瑞億說已送養，確切送養日不確定（先填 2026-12）；故事、送養貼文連結、送養照片之後補"
+    },
     {
       "id": "jinbao",
       "name": "進寶",

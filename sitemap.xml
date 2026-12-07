@@ -46,10 +46,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://catwarmhouse.org/cat/cream.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://catwarmhouse.org/cat/chienchien.html</loc>
     <priority>0.8</priority>
   </url>
@@ -232,6 +228,10 @@
   <url>
     <loc>https://catwarmhouse.org/cat/qiumei.html</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catwarmhouse.org/cat/cream.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://catwarmhouse.org/cat/jinbao.html</loc>
