@@ -68,7 +68,7 @@ var HERO_V = '?v=998d7668';
 // 貓咪照片的版本號。照片換新的時候檔名不變（cream-1.jpg 永遠叫 cream-1.jpg），
 // 沒有版本號的話，看過的人會一直看到瀏覽器快取裡的舊圖。
 // 數字一樣由 tools/更新版本號.py 自動換掉。
-var PHOTO_V = '?v=efb44d68';
+var PHOTO_V = '?v=27db1aca';
 // 手機版和電腦版的橫幅是兩張不同的圖，這裡記住現在是哪一種螢幕
 var heroWide = window.matchMedia('(min-width: 761px)');
 var _heroExt = null;
@@ -1346,7 +1346,7 @@ function initGames() {
         '<div class="cat-photo">' + cover + '</div>' +
         '<div class="cat-body">' +
           '<span class="tag ' + sec.tagCls + '">' + sec.tag + '</span>' +
-          (g.counter ? ' <span class="tag tag-ok tag-count" data-counter="' + g.counter + '" hidden></span>' : '') +
+          (g.counter ? ' <span class="tag tag-ok tag-count" data-counter="' + g.counter + '"' + (g.counterLabel ? ' data-label="' + g.counterLabel + '"' : '') + ' hidden></span>' : '') +
           '<h3>' + g.name + ' ↗</h3>' +
           '<p class="cat-desc">' + (g.desc || '') + '</p>' +
           (g.note ? '<p class="draft-note" style="color:var(--ink-soft);font-weight:400">' + g.note + '</p>' : '') +
@@ -1386,7 +1386,7 @@ function initGameCounters() {
       .then(function (d) {
         var n = d ? Number(d.count) : NaN;
         if (!(n >= 0)) return;
-        el.textContent = '🐾 已被嚕 ' + Math.floor(n).toLocaleString('en-US') + ' 次';
+        el.textContent = (el.getAttribute('data-label') || '🐾 已被嚕 {n} 次').replace('{n}', Math.floor(n).toLocaleString('en-US'));   // 字樣在 games.js 的 counterLabel
         el.hidden = false;
       })
       .catch(function () {});

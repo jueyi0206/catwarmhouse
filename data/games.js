@@ -10,9 +10,10 @@
 //   "light" ⚡ 隨手玩：檔案小、點開就能玩（放上面）
 //   "big"   🎮 大型冒險：Godot 這類要先下載的（放下面，會提醒連 Wi-Fi）
 //   沒寫 type 當成 light。某一區沒有遊戲時，那一區自動不顯示。
+// counter：全網計數器（Google Apps Script 網址），counterLabel 是標籤字樣，{n} 會換成數字（沒寫就是「🐾 已被嚕 {n} 次」）。
 
 window.GAMES_DATA = {
-  "_最後更新": "2026-12-01",
+  "_最後更新": "2026-12-08",
 
   "games": [
     {
@@ -23,6 +24,17 @@ window.GAMES_DATA = {
       "url": "https://jueyi0206.github.io/cat-petting/",
       "cover": "game-cat-petting.jpg",
       "counter": "https://script.google.com/macros/s/AKfycbyzDxbJUanaNFuFRe_EjE_khZK5ifcc5U4jEZNfVmnYIOwdjYJeS1Sc8DzZwCF0UlDi/exec",
+      "note": "※ 這只是遊戲，貓咪在遊戲裡的反應不代表牠們真實的性格。"
+    },
+    {
+      "id": "fat-cat-rocket",
+      "name": "胖毛飛彈：蹬牆大作戰",
+      "desc": "胖毛力大無窮，雙腳往牆上一蹬就飛出去！點兩下決定角度和力道，飛行中還能噴氣、俯衝，撞飛紙箱和飼料碗，看你能不能幫牠飛破一萬公尺。路上還有等家的貓窩夥伴出拳相挺。",
+      "type": "light",
+      "url": "https://jueyi0206.github.io/fat-cat-rocket/",
+      "cover": "game-fat-cat-rocket.jpg",
+      "counter": "https://script.google.com/macros/s/AKfycbwmuhONxtmrgHG3CL0N-KGr3b4m3JmsviynGyWNs7DUSj3I8nxfl8dAsvMmRzgIV2Fx/exec",
+      "counterLabel": "🚀 已發射 {n} 次",
       "note": "※ 這只是遊戲，貓咪在遊戲裡的反應不代表牠們真實的性格。"
     },
     {
