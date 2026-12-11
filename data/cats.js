@@ -803,10 +803,17 @@ window.CAT_DATA = {
       "feature": "亮顏小王子",
       "personality": "個性溫潤親人，善討摸不喜抱，被摸會瞇眼、尾巴豎直",
       "health": "疫苗 ☑、節育 ☑",
-      "story": "",
-      "photos": ["cats/cream-1.jpg", "cats/cream-2.jpg", "cats/cream-3.jpg"],
+      "story": [
+        "奶油有一身白白軟軟的長毛，加上圓潤的大眼睛和捲捲的耳朵，總讓人忍不住多看幾眼。離開原本的環境後，他來到貓窩，重新等待一個安心的歸宿；不到半年，就遇見了新家人。",
+        "奶油只對熟悉的人親近，但也不是隨時都要討抱的類型。比起熱情撒嬌，他更常在自己的小天地裡打盹、玩耍，保持著貴族般的邊界感。",
+        "謝謝新家人很快就把一切準備周全。奶油到新家的當晚沒有任何不適應，很自然地趴著休息、吃吃喝喝，和在貓窩時一樣自在。新家人也持續和貓窩分享他的近況。"
+      ],
+      "photos": ["adopted/cream-1.jpg", "adopted/cream-2.jpg", "adopted/cream-3.jpg"],
       "video": "https://www.youtube.com/shorts/Bq_afoAB8ng",
-      "confirmed": "⚠️ 2026-12-07 瑞億說已送養，確切送養日不確定（先填 2026-12）；故事、送養貼文連結、送養照片之後補"
+      "sources": [
+        { "label": "送養日（官方 FB）", "url": "https://www.facebook.com/permalink.php?story_fbid=1719161890223199&id=100063882136906" }
+      ],
+      "confirmed": "2026-12-11 故事依官方 FB 送養文（12/11 發布，寫「這週順利到新家」）整理；homeDate 填 2026-12。照片是送養文的紙箱正面、趴地、攀籠三張（都沒有人臉），原圖在 日暖粉專_新入住送養/圖片_已送出/31_奶油_*.jpg"
     },
     {
       "id": "jinbao",
