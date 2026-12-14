@@ -7,7 +7,7 @@
    =========================================================== */
 @font-face {
   font-family: "Huninn";
-  src: url("fonts/huninn-subset.woff2?v=26452efc") format("woff2");
+  src: url("fonts/huninn-subset.woff2?v=67bdc163") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
@@ -987,6 +987,13 @@ body[class*="theme-"] .cat-sheet {
 }
 .theme-piano {  
   background: #EEEFF3;                  /* 鋼琴（賓士貓） */
+  --art-m: url("../images/bg/piano-m.jpg?v=b575b5a7");
+  --art-d: url("../images/bg/piano-d.jpg?v=947298c8");
+  --hero-gap: 50vw;
+}
+/* 乳牛貓：頁首橫幅是牧場（images/hero/farm-*），單貓頁背景還沒畫，先借用鋼琴 */
+.theme-farm {
+  background: #EEEFF3;                  /* 先用鋼琴（賓士貓）的背景 */
   --art-m: url("../images/bg/piano-m.jpg?v=b575b5a7");
   --art-d: url("../images/bg/piano-d.jpg?v=947298c8");
   --hero-gap: 50vw;

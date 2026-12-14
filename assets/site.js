@@ -63,7 +63,7 @@ function applyShopSwitch() {
   });
 }
 
-var HERO_V = '?v=998d7668';
+var HERO_V = '?v=1ab0bcc3';
 
 // 貓咪照片的版本號。照片換新的時候檔名不變（cream-1.jpg 永遠叫 cream-1.jpg），
 // 沒有版本號的話，看過的人會一直看到瀏覽器快取裡的舊圖。
@@ -104,7 +104,7 @@ function setHero(filter) {
   hero.style.setProperty(prop, 'url("' + base + name + suffix + ext + v + '")');
 
   // 標題那條色帶的顏色。只有夜晚是深色插畫，用深色的條配白字；
-  // 其餘七張淺色插畫用白色的條配深藍字。
+  // 其餘的淺色插畫用白色的條配深藍字。
   var dark = (name === 'night');
   hero.style.setProperty('--hero-ink', dark ? '#FFFFFF' : '#26314A');
   hero.style.setProperty('--hero-band',
@@ -117,6 +117,7 @@ function setHero(filter) {
     night:  '#6E7CAE',   // 夜空的藍紫
     snow:   '#9CBBDC',   // 雪地的淡藍
     piano:  '#A3A8B6',   // 鋼琴的灰
+    farm:   '#9DBE95',   // 牧場的草綠
     garden: '#D7A08F',   // 花園的暖粉
     autumn: '#C89A69',   // 秋天的褐
     sunset: '#E2A271',   // 夕陽的橘
