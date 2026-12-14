@@ -991,12 +991,11 @@ body[class*="theme-"] .cat-sheet {
   --art-d: url("../images/bg/piano-d.jpg?v=947298c8");
   --hero-gap: 50vw;
 }
-/* 乳牛貓：頁首橫幅是牧場（images/hero/farm-*），單貓頁背景還沒畫，先借用鋼琴 */
-.theme-farm {
-  background: #EEEFF3;                  /* 先用鋼琴（賓士貓）的背景 */
-  --art-m: url("../images/bg/piano-m.jpg?v=b575b5a7");
-  --art-d: url("../images/bg/piano-d.jpg?v=947298c8");
-  --hero-gap: 50vw;
+.theme-farm {   
+  background: #FEF6E3;                  /* 晴天牧場（乳牛貓） */
+  --art-m: url("../images/bg/farm-m.jpg?v=df716305");
+  --art-d: url("../images/bg/farm-d.jpg?v=2e21e8f3");
+  --hero-gap: 48vw;
 }
 .theme-garden { 
   background: #FEEDE5;                  /* 花園（三花貓） */
