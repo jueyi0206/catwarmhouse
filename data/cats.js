@@ -20,8 +20,8 @@ window.CAT_DATA = {
   // 「等家的貓咪」頁的毛色篩選鈕，就是照這個清單產生的。
   // 要新增、改名、調順序，改這一行就好，網頁會自動跟著變。
   // 注意：改完之後，每隻貓的 colorType 要填成一模一樣的字，不然會對不上。
-  // （乳牛貓歸在賓士貓，不另外分一類。）
-  "_毛色分類": ["黑貓", "白貓", "賓士貓", "三花貓", "玳瑁貓", "橘貓", "虎斑貓"],
+  // 賓士貓＝黑多白少（像貝兒）；乳牛貓＝白多黑少（像片片）。2026-12-14 瑞億定的分法。
+  "_毛色分類": ["黑貓", "白貓", "賓士貓", "乳牛貓", "三花貓", "玳瑁貓", "橘貓", "虎斑貓"],
 
   // 每個毛色在「單隻貓介紹頁」用哪一種背景主題。
   // 左邊是毛色，右邊是主題代號（背景圖寫在 assets/style.css）。
@@ -30,6 +30,7 @@ window.CAT_DATA = {
     "黑貓":   "night",    // 夜晚：星空、月亮、夜裡的屋頂
     "白貓":   "snow",     // 雪地：雪花、雪人、冬天的小屋
     "賓士貓": "piano",    // 黑白：鋼琴琴鍵、音符（像穿燕尾服）
+    "乳牛貓": "piano",    // 白多黑少的黑白貓，跟賓士貓共用鋼琴主題
     "三花貓": "garden",   // 花園：三色的花、春天
     "玳瑁貓": "autumn",   // 秋天：落葉、楓葉（玳瑁的顏色像秋天）
     "橘貓":   "sunset",   // 夕陽：橘子、暖陽、黃昏
@@ -108,7 +109,7 @@ window.CAT_DATA = {
       "sex": "公",
       "age": "2歲",
       "color": "白底黑",
-      "colorType": "賓士貓",
+      "colorType": "乳牛貓",
       "feature": "熱情小里長",
       "personality": "貼心主動、親人、不挑食",
       "health": "疫苗 ☑、節育 ☑",
@@ -172,7 +173,7 @@ window.CAT_DATA = {
       "sex": "公",
       "age": "6歲",
       "color": "黑白（乳牛）",
-      "colorType": "賓士貓",
+      "colorType": "乳牛貓",
       "feature": "健體美顏型男",
       "personality": "貴族氣質，易親近最佳陪伴",
       "health": "疫苗 ☑、節育 ☑",
@@ -220,7 +221,7 @@ window.CAT_DATA = {
       "sex": "母",
       "age": "3歲+",
       "color": "黑白（乳牛）",
-      "colorType": "賓士貓",
+      "colorType": "乳牛貓",
       "feature": "快閃女飛俠",
       "personality": "敏感、機靈，胃口好",
       "health": "疫苗 ☑、節育 ☑",
@@ -251,7 +252,7 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "母",
       "age": "4歲+",
-      "color": "黑白（乳牛）",
+      "color": "黑白（賓士）",
       "colorType": "賓士貓",
       "feature": "微甜系美貓",
       "personality": "娃娃般的身形，迷人討喜",
@@ -284,7 +285,7 @@ window.CAT_DATA = {
       "sex": "母",
       "age": "3歲",
       "color": "黑白（乳牛）",
-      "colorType": "賓士貓",
+      "colorType": "乳牛貓",
       "feature": "健身美少女",
       "personality": "好惡分明，恣意搞笑",
       "health": "疫苗 ☑、節育 ☑",
@@ -347,8 +348,8 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "公",
       "age": "10歲+",
-      "color": "賓士貓",
-      "colorType": "賓士貓",
+      "color": "黑白（乳牛）",
+      "colorType": "乳牛貓",
       "feature": "貓界李榮浩",
       "personality": "眼神無辜，個性木訥耿直",
       "health": "疫苗 ☑、節育 ☑",
@@ -427,7 +428,7 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "公",
       "age": "5歲",
-      "color": "黑白（乳牛）",
+      "color": "黑白（賓士）",
       "colorType": "賓士貓",
       "feature": "特級隱士",
       "personality": "專注觀察，保持距離美感",
@@ -443,7 +444,7 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "母",
       "age": "4歲",
-      "color": "黑白（乳牛）",
+      "color": "黑白（賓士）",
       "colorType": "賓士貓",
       "feature": "閃電秘密客",
       "personality": "膽小、機警，擅觀察",
@@ -491,7 +492,7 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "母",
       "age": "7歲+",
-      "color": "黑白（乳牛）",
+      "color": "黑白（賓士）",
       "colorType": "賓士貓",
       "feature": "冷豔誘人美貓",
       "personality": "有耐心不躁動，眼神直勾心底",
@@ -635,8 +636,8 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "母",
       "age": "3歲",
-      "color": "賓士貓",
-      "colorType": "賓士貓",
+      "color": "黑白（乳牛）",
+      "colorType": "乳牛貓",
       "feature": "溫柔內斂美貓",
       "personality": "斜分頭、富含仙氣，喜歡乾飼料",
       "health": "疫苗 ☑、節育 ☑",
@@ -651,8 +652,8 @@ window.CAT_DATA = {
       "status": "wait",
       "sex": "母",
       "age": "3歲",
-      "color": "賓士貓",
-      "colorType": "賓士貓",
+      "color": "黑白（乳牛）",
+      "colorType": "乳牛貓",
       "feature": "特級甜蜜尤物",
       "personality": "妙鼻貼黑鼻心特色，喜翻滾偷咬撒嬌",
       "health": "疫苗 ☑、節育 ☑",
