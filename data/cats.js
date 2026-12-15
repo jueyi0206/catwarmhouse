@@ -812,7 +812,8 @@ window.CAT_DATA = {
       "photos": ["adopted/cream-1.jpg", "adopted/cream-2.jpg", "adopted/cream-3.jpg"],
       "video": "https://www.youtube.com/shorts/Bq_afoAB8ng",
       "sources": [
-        { "label": "送養日（官方 FB）", "url": "https://www.facebook.com/permalink.php?story_fbid=1719161890223199&id=100063882136906" }
+        { "label": "送養日（官方 FB）", "url": "https://www.facebook.com/permalink.php?story_fbid=1719161890223199&id=100063882136906" },
+        { "label": "送養日（官方 IG）", "url": "https://www.instagram.com/p/DgzmdbIJcaV/" }
       ],
       "confirmed": "2026-12-11 故事依官方 FB 送養文（12/11 發布，寫「這週順利到新家」）整理；homeDate 填 2026-12。照片是送養文的紙箱正面、趴地、攀籠三張（都沒有人臉），原圖在 日暖粉專_新入住送養/圖片_已送出/31_奶油_*.jpg"
     },
