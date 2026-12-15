@@ -341,7 +341,7 @@ h3 { font-size: 1.1rem; margin: 1.6em 0 .4em; }
 .tag-wait { background: var(--wait-bg); color: var(--wait); }
 .tag-done { background: var(--done-bg); color: var(--done); }
 .tag-ask  { background: var(--todo-bg); color: var(--todo); }
-/* 毛色分類標籤（等家的貓咪用這個，不顯示狀態） */
+/* 毛色分類標籤（等家的貓咪：排在「待領養」後面） */
 .tag-color { background: var(--brand-lt); color: var(--brand-dk); }
 /* 遊戲卡片：全網被嚕次數（抓到數字才淡入，見 site.js 的 initGameCounters） */
 .tag-count { animation: tagfade .6s ease-out; }   /* 跟「秒開・免下載」之間靠空白隔開；卡片太窄會自動換到下一行 */

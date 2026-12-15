@@ -157,6 +157,8 @@ def cat_body(cat):
                      % (esc(photos[0]), esc(cat["name"])))
     if home:
         parts.append('<span class="tag tag-done">已找到家</span>')
+    else:
+        parts.append('<span class="tag tag-ok">待領養</span>')
     parts.append("<h1>%s</h1>" % esc(cat["name"]))
     rows = [("性別", "sex"), ("年齡", "age"), ("花色", "color"),
             ("特徵", "feature"), ("個性", "personality"), ("健康狀況", "health")]

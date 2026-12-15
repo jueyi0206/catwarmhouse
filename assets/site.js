@@ -210,10 +210,9 @@ function catCard(cat) {
     return v && v !== '待確認' && v !== '年齡不詳';
   }).join('・');
 
-  // 標籤顯示毛色分類。等家的貓咪一律都是等家中，所以不顯示狀態。
-  var tag = cat.colorType
-    ? '<span class="tag tag-color">' + cat.colorType + '</span>'
-    : '';
+  // 標籤：「待領養」＋毛色分類（2026-12-15 起加上待領養，分享連結點進來的人一眼就知道）
+  var tag = '<span class="tag tag-ok">待領養</span>' +
+    (cat.colorType ? ' <span class="tag tag-color">' + cat.colorType + '</span>' : '');
 
   var healthLine = (cat.health && cat.health !== '待貓窩確認')
     ? '<p class="cat-health">' + formatHealthHtml(cat.health) + '</p>'
@@ -748,10 +747,11 @@ function initCatDetail() {
     document.body.classList.add('theme-' + themes[cat.colorType]);
   }
 
-  // 已經找到家的貓才顯示狀態標籤；等家中的改顯示毛色分類
+  // 已找到家 → 「已找到家」；等家中 → 「待領養」＋毛色分類
   var tag = cat.status === 'home'
     ? '<span class="tag tag-done">已找到家</span>'
-    : (cat.colorType ? '<span class="tag tag-color">' + cat.colorType + '</span>' : '');
+    : '<span class="tag tag-ok">待領養</span>' +
+      (cat.colorType ? ' <span class="tag tag-color">' + cat.colorType + '</span>' : '');
 
   var photo = photoCollage(cat);
   var 已送養 = cat.status === 'home';
