@@ -13,7 +13,7 @@
 // counter：全網計數器（Google Apps Script 網址），counterLabel 是標籤字樣，{n} 會換成數字（沒寫就是「🐾 已被嚕 {n} 次」）。
 
 window.GAMES_DATA = {
-  "_最後更新": "2026-12-08",
+  "_最後更新": "2026-12-19",
 
   "games": [
     {
@@ -36,6 +36,17 @@ window.GAMES_DATA = {
       "counter": "https://script.google.com/macros/s/AKfycbwmuhONxtmrgHG3CL0N-KGr3b4m3JmsviynGyWNs7DUSj3I8nxfl8dAsvMmRzgIV2Fx/exec",
       "counterLabel": "🚀 已發射 {n} 次",
       "note": "※ 這只是遊戲，貓咪在遊戲裡的反應不代表牠們真實的性格。"
+    },
+    {
+      "id": "cat-wheel-gym",
+      "name": "逗貓棒健身教練：滾輪健身房",
+      "desc": "拿逗貓棒帶貓窩的真貓跑滾輪！在貓前面晃牠會追著加速，到後面晃牠會慢下來，速度保持在綠區才燃脂。今天的學員是自律組、躺平組還是三分鐘熱度？共有 12 種健身結局等你收集。",
+      "type": "light",
+      "url": "https://jueyi0206.github.io/cat-wheel-gym/",
+      "cover": "game-cat-wheel-gym.jpg",
+      "counter": "https://script.google.com/macros/s/AKfycbyvStFrfncDL-eOum9K79LOcHIkuMzGfFhb-5gtTjblTaKurop6XkoemszLhyxbhanR/exec",
+      "counterLabel": "🏃 已健身 {n} 次",
+      "note": "※ 這只是遊戲，貓咪在遊戲裡的「今天狀態」不代表牠們真實的個性。"
     },
     {
       "id": "cat-pinball",
