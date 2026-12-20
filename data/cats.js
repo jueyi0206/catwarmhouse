@@ -1448,6 +1448,7 @@ window.CAT_DATA = {
     },
     {
       "id": "fenyuan",
+      "hide": true,   // 2026-12-17 退養回貓窩，暫時隱藏；明年可能重新上架（改回等家的貓）
       "name": "粉圓",
       "status": "home",
       "homeDate": "2023-04-02",
@@ -1467,6 +1468,7 @@ window.CAT_DATA = {
     },
     {
       "id": "jidan",
+      "hide": true,   // 2026-12-17 退養回貓窩，暫時隱藏；明年可能重新上架（改回等家的貓）
       "name": "雞蛋",
       "status": "home",
       "homeDate": "2023-03-24",
