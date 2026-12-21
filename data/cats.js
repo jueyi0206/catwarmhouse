@@ -39,6 +39,21 @@ window.CAT_DATA = {
 
   "cats": [
     {
+      "id": "haodai",
+      "name": "浩呆",
+      "status": "wait",
+      "sex": "公",
+      "age": "年齡不詳",
+      "color": "虎斑帶白",
+      "colorType": "虎斑貓",
+      "feature": "眉頭深鎖的小硬漢",
+      "personality": "剛來到貓窩，還很怕生、防備心重，志工正在慢慢親訓中",
+      "health": "待貓窩確認",
+      "story": "",
+      "photos": ["cats/haodai-1.jpg", "cats/haodai-2.jpg", "cats/haodai-3.jpg"],
+      "confirmed": "⚠️ 2026-12-22 瑞億給沙龍照新增；12/17 新入貓窩（頻道 cats.md）。瑞億提供：公貓、年齡不詳、剛到貓窩很兇怕生親訓中；稱號由 Claude 擬（瑞億同意）。⚠️ 年齡、疫苗、節育等健康資料貓窩還沒有，有了再補"
+    },
+    {
       "id": "chienchien",
       "name": "錢錢",
       "status": "wait",
